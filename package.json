@@ -1,0 +1,16 @@
+{
+  "name": "rme-selayar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.2"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}
