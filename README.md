@@ -75,6 +75,14 @@ Aplikasi dapat berjalan tanpa internet. Jika browser tidak terbuka otomatis, buk
 - Jika ingin menjalankan demo tanpa server, buka [app/index.html](app/index.html) langsung dari File Explorer. Data yang disimpan dengan cara ini terpisah dari data di alamat server lokal. Gunakan cara buka yang sama untuk melanjutkan pekerjaan.
 - Jika halaman lama masih kosong setelah pembaruan, tekan **Ctrl+F5** untuk memuat ulang halaman.
 
+## Versi web di Vercel
+
+Buka [RME Selayar di Vercel](https://selayar.vercel.app/) untuk mencoba demo tanpa menjalankan server Windows. Gunakan hanya data fiktif.
+
+Konfigurasi [vercel.json](vercel.json) menetapkan folder `app` sebagai direktori publik. Vercel menyajikan HTML, CSS, dan JavaScript langsung tanpa menjalankan `server.js`. Server Node.js tetap digunakan untuk menjalankan aplikasi secara lokal.
+
+Perubahan di cabang `main` memicu deployment melalui integrasi GitHub. Setelah deployment selesai, periksa apakah dashboard dan menu registrasi dapat dibuka. Data pada domain Vercel tersimpan terpisah dari data pada alamat lokal.
+
 ## Penyimpanan data
 
 Data demo menggunakan kunci `rme-selayar-v2-demo-1` di `localStorage`. Gunakan browser, profil, dan alamat yang sama untuk melihat data kembali. Data dari file HTML yang dibuka langsung atau dari browser lain tidak disalin otomatis. Menghapus data situs juga menghapus perubahan lokal.
